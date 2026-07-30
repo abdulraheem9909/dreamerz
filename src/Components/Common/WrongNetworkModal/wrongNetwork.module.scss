@@ -1,0 +1,55 @@
+.wrapper {
+  .mainheading {
+    margin-bottom: 20px;
+    font-family: "Stella";
+    display: flex;
+    justify-content: center;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 5rem;
+    line-height: 7rem;
+    color: red;
+    /* identical to box height, or 147% */
+    text-transform: capitalize;
+  }
+  .imageWrapper {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    max-width: 20rem;
+    width: 100%;
+    height: auto;
+    margin: 0px auto;
+    img {
+      width: 100%;
+    }
+  }
+  .text {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 2.5rem;
+    line-height: 2.5rem;
+    text-align: center;
+  }
+  .links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column-gap: 3rem;
+    column-gap: 3rem;
+    width: 50%;
+    margin: 0px auto;
+    border-top: 1px solid #ffffff;
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+    .icon {
+      cursor: pointer;
+      max-width: 3rem;
+      &:hover {
+        filter: invert(42%) sepia(10%) saturate(4817%) hue-rotate(315deg)
+          brightness(121%) contrast(101%);
+      }
+    }
+  }
+}

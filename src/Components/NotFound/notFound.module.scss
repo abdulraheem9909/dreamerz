@@ -1,0 +1,38 @@
+.wrapper {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  padding: 5rem;
+  min-height: 50vh;
+  max-width: 70rem;
+  margin: 0px auto;
+  align-items: center;
+  row-gap: 4rem;
+
+  img {
+    width: 100%;
+    margin: 0px auto;
+  }
+}
+.button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 1.3rem 4.5rem;
+  outline: none;
+  border: 1px solid #c488b6;
+  background: linear-gradient(180deg, #ff8686 0%, #6c8bff 81.04%);
+  border-radius: 6rem;
+  color: white;
+  font-size: 2rem;
+  font-family: "Kalistra";
+  min-width: 20rem;
+  margin: 0px auto;
+  &:hover {
+    border: 1px solid #ff8686;
+    background: transparent;
+    color: #ff8686;
+    cursor: pointer;
+  }
+}

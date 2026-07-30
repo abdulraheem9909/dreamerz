@@ -1,0 +1,103 @@
+@font-face {
+  font-family: "Kalistra";
+  src: url("/src/Assets/Fonts/Kalistra.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Stella";
+  src: url("/src/Assets/Fonts/Stella\ Demo.ttf") format("truetype");
+}
+body {
+  margin: 0;
+  font-family: "Kalistra", "Stella";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(189deg, #6c8bff 0%, #ff8686 70.04%);
+  /* transform: matrix(1, 0, 0, -1, 0, 0); */
+  min-height: 100vh;
+  color: white;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+html {
+  font-size: 45%;
+}
+@media (min-width: 768px) {
+  html {
+    font-size: 55%;
+  }
+}
+
+@media (min-width: 1024px) {
+  html {
+    font-size: 62.5%;
+  }
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox  */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey;
+  border-radius: 10px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(189deg, #ff8686 0%, #6c8bff 70.04%);
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(189deg, #ff8686 0%, #6c8bff 70.04%);
+}
+@media (max-width: 320px) {
+  body {
+    zoom: 80%;
+  }
+}
+@media (max-width: 280px) {
+  body {
+    zoom: 70%;
+  }
+}
+@media (max-width: 240px) {
+  body {
+    zoom: 55%;
+  }
+}
+@media (max-width: 200px) {
+  body {
+    zoom: 40%;
+  }
+}
+@media (max-width: 150px) {
+  body {
+    zoom: 30%;
+  }
+}
+@media (max-width: 100px) {
+  body {
+    zoom: 20%;
+  }
+}
+@media (max-width: 50px) {
+  body {
+    zoom: 20%;
+  }
+}
